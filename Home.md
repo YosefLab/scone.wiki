@@ -35,7 +35,7 @@ The release may be installed using the R command line utility:
 R CMD install .
 ```
 
-### Running Simple SCONE Runs in Command Line ###
+### SCONE Easy-Bake Script: Run Essential SCONE Modules ###
 
 Within the git repo, users can access the `ezbake.R` script 
 
